@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "bytes": 312501,
+      "content_type": "image/jpeg",
+      "data_type": "Url",
+      "index": 0,
+      "path": "/Users/bytedance/Desktop/产品PRD/【V5】直播新形态/tts-fried-rice-demo/assets/actions/video/act_show_dish/last_frame_0.image",
+      "slot": "last_frame",
+      "source": "url"
+    },
+    {
+      "bytes": 2214935,
+      "content_type": "video/mp4",
+      "data_type": "Url",
+      "index": 0,
+      "path": "/Users/bytedance/Desktop/产品PRD/【V5】直播新形态/tts-fried-rice-demo/assets/actions/video/act_show_dish/output_0.image",
+      "slot": "output",
+      "source": "url"
+    }
+  ]
+}

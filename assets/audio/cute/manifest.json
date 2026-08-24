@@ -1,0 +1,76 @@
+{
+  "voice": "saturn_zh_female_keainvsheng_tob",
+  "resource": "seed-tts-2.0",
+  "items": {
+    "GREET": {
+      "text": "大家好呀，欢迎来到我的炒饭直播～",
+      "bytes": 26925,
+      "ok": true
+    },
+    "TURN_ON_HEAT": {
+      "text": "好嘞，我们开火啦",
+      "bytes": 19629,
+      "ok": true
+    },
+    "ADD_OIL": {
+      "text": "先加一点点油哦",
+      "bytes": 15789,
+      "ok": true
+    },
+    "ADD_EGG": {
+      "text": "把鸡蛋打进去～",
+      "bytes": 14637,
+      "ok": true
+    },
+    "SCRAMBLE_EGG": {
+      "text": "快速炒散蛋液",
+      "bytes": 15021,
+      "ok": true
+    },
+    "ADD_RICE": {
+      "text": "米饭倒进来咯",
+      "bytes": 14253,
+      "ok": true
+    },
+    "STIR_FRY": {
+      "text": "大火翻炒一下",
+      "bytes": 15021,
+      "ok": true
+    },
+    "ADD_SALT": {
+      "text": "加一点盐调味",
+      "bytes": 15021,
+      "ok": true
+    },
+    "ADD_SOY_SAUCE": {
+      "text": "再来一点酱油",
+      "bytes": 15405,
+      "ok": true
+    },
+    "ADD_SCALLION": {
+      "text": "撒上香香的葱花",
+      "bytes": 17709,
+      "ok": true
+    },
+    "TURN_OFF_HEAT": {
+      "text": "关火，准备装盘啦",
+      "bytes": 20397,
+      "ok": true
+    },
+    "PLATE_DISH": {
+      "text": "炒饭出锅装盘～",
+      "bytes": 17325,
+      "ok": true
+    },
+    "SHOW_DISH": {
+      "text": "成品给大家看看呀",
+      "bytes": 16365,
+      "ok": true
+    },
+    "BOOT": {
+      "text": "炒饭直播准备就绪，开始咯",
+      "bytes": 25389,
+      "ok": true
+    }
+  }
+}
