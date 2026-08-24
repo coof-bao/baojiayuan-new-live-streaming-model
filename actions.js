@@ -425,12 +425,6 @@
 
       if (meta.idleAfter === "serve") {
         await this._toIdle("serve");
-      } else if (this.queue.length === 0) {
-        clearTimeout(this._idleT);
-        this._idleT = setTimeout(() => {
-          if (this.busy || this.queue.length) return;
-          if (this.mode === "cook") this._resumeIdleCook();
-        }, 2800);
       }
       return { played: true, mode: "video", command, clip_id: meta.clip_id, effect: meta.effect };
     }
